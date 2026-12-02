@@ -1,0 +1,404 @@
+Uri: https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\ajax\libs\webfont\1.6.26\webfont.js
+Content Type: text/javascript
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182de9_Qoute Left.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182de9_Qoute Left.svg
+Content Type: image/svg+xml
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182df7_Qoute Right.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182df7_Qoute Right.svg
+Content Type: image/svg+xml
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182e38_Up Arrow.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182e38_Up Arrow.svg
+Content Type: image/svg+xml
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182e39_1x1-p-1080.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182e39_1x1-p-1080.jpg
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182e39_1x1-p-500.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182e39_1x1-p-500.jpg
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182e39_1x1-p-800.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182e39_1x1-p-800.jpg
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182e39_1x1.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182e39_1x1-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07-p-1080.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07-p-1080-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07-p-500-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07-p-800-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8626e9331233989fea_Image 06-p-1080.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8626e9331233989fea_Image 06-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8626e9331233989fea_Image 06-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8626e9331233989fea_Image 06-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8626e9331233989fea_Image 06-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8626e9331233989fea_Image 06-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f8626e9331233989fea_Image 06.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8626e9331233989fea_Image 06-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05-p-1080.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05-p-1080-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05-p-500-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05-p-800-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f86e36018d2f9a4838a_Image 08-p-1080.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f86e36018d2f9a4838a_Image 08-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f86e36018d2f9a4838a_Image 08-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f86e36018d2f9a4838a_Image 08-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f86e36018d2f9a4838a_Image 08-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f86e36018d2f9a4838a_Image 08-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d47f86e36018d2f9a4838a_Image 08.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f86e36018d2f9a4838a_Image 08-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d49917af62c462477ef4c5_Hero Image-p-1080.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d49917af62c462477ef4c5_Hero Image-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d49917af62c462477ef4c5_Hero Image-p-1600.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d49917af62c462477ef4c5_Hero Image-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d49917af62c462477ef4c5_Hero Image-p-2000.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d49917af62c462477ef4c5_Hero Image-p-2000.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d49917af62c462477ef4c5_Hero Image-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d49917af62c462477ef4c5_Hero Image-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d49917af62c462477ef4c5_Hero Image-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d49917af62c462477ef4c5_Hero Image-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/65d49917af62c462477ef4c5_Hero Image.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d49917af62c462477ef4c5_Hero Image-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/css/ovo-procapture.webflow.5960e0d1d.css
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\css\ovo-procapture.webflow.5960e0d1d.css
+Content Type: text/css
+
+Uri: https://assets-global.website-files.com/65d47d56ff3549e596182dc5/js/webflow.d4206c449.js
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\js\webflow.d4206c449.js
+Content Type: text/javascript
+
+Uri: https://assets.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182e28_Montserrat-VariableFont_wght.ttf
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182e28_Montserrat-VariableFont_wght.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://cdn.prod.website-files.com/646270ca8cac509e47f4febc/646270ca8cac509e47f4fef2_Blog Image 05.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\646270ca8cac509e47f4febc\646270ca8cac509e47f4fef2_Blog Image 05.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/646270ca8cac509e47f4febc/646270ca8cac509e47f4fef6_feather-og.png
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\646270ca8cac509e47f4febc\646270ca8cac509e47f4fef6_feather-og.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182dea_Home Icon.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182dea_Home Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182dec_Style Guide Icon.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182dec_Style Guide Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182dee_Loading Icon.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182dee_Loading Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182df0_I Icon.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182df0_I Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182df5_Back Icon.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182df5_Back Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182dfa_Flag Icon.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182dfa_Flag Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47d56ff3549e596182e39_1x1.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47d56ff3549e596182e39_1x1.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47e3160fdb588cd46837d_Fav.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47e3160fdb588cd46837d_Fav.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47e3990726ecb60184482_Webclip.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47e3990726ecb60184482_Webclip.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07-p-1080.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f8615777cf59887b1b7_Image 07.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8615777cf59887b1b7_Image 07.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f8626e9331233989fea_Image 06.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f8626e9331233989fea_Image 06.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05-p-1080.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f862c1a81c4a2221514_Image 05.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f862c1a81c4a2221514_Image 05.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865131156ed15fb833_Image 01-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865131156ed15fb833_Image 01-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865131156ed15fb833_Image 01-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865131156ed15fb833_Image 01-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865131156ed15fb833_Image 01.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865131156ed15fb833_Image 01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865aee1a4b0153103d_Image 03-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865aee1a4b0153103d_Image 03-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865aee1a4b0153103d_Image 03-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865aee1a4b0153103d_Image 03-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865aee1a4b0153103d_Image 03.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865aee1a4b0153103d_Image 03.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865dc9309241e2b975_Image 04-p-500.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865dc9309241e2b975_Image 04-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865dc9309241e2b975_Image 04-p-800.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865dc9309241e2b975_Image 04-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f865dc9309241e2b975_Image 04.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f865dc9309241e2b975_Image 04.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d47f86e36018d2f9a4838a_Image 08.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d47f86e36018d2f9a4838a_Image 08.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d49917af62c462477ef4c5_Hero Image.webp
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d49917af62c462477ef4c5_Hero Image.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dc5/65d76b95dc783b085892e5ef_Menu Icon.svg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dc5\65d76b95dc783b085892e5ef_Menu Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc8291917233609c2dc888_Project Image 01-p-1080.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc8291917233609c2dc888_Project Image 01-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc8291917233609c2dc888_Project Image 01-p-500.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc8291917233609c2dc888_Project Image 01-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc8291917233609c2dc888_Project Image 01-p-800.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc8291917233609c2dc888_Project Image 01-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc8291917233609c2dc888_Project Image 01.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc8291917233609c2dc888_Project Image 01.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a0e1656b9ace3b8d0c_Rectangle 13-p-1080.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a0e1656b9ace3b8d0c_Rectangle 13-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a0e1656b9ace3b8d0c_Rectangle 13-p-500.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a0e1656b9ace3b8d0c_Rectangle 13-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a0e1656b9ace3b8d0c_Rectangle 13-p-800.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a0e1656b9ace3b8d0c_Rectangle 13-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a0e1656b9ace3b8d0c_Rectangle 13.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a0e1656b9ace3b8d0c_Rectangle 13.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a93bf95a12c8127f45_Rectangle 12-p-1080.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a93bf95a12c8127f45_Rectangle 12-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a93bf95a12c8127f45_Rectangle 12-p-500.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a93bf95a12c8127f45_Rectangle 12-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a93bf95a12c8127f45_Rectangle 12-p-800.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a93bf95a12c8127f45_Rectangle 12-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82a93bf95a12c8127f45_Rectangle 12.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82a93bf95a12c8127f45_Rectangle 12.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82b31ee62800a6b9709b_Rectangle 27-p-1080.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82b31ee62800a6b9709b_Rectangle 27-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82b31ee62800a6b9709b_Rectangle 27-p-500.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82b31ee62800a6b9709b_Rectangle 27-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82b31ee62800a6b9709b_Rectangle 27-p-800.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82b31ee62800a6b9709b_Rectangle 27-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82b31ee62800a6b9709b_Rectangle 27.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82b31ee62800a6b9709b_Rectangle 27.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82c3e7a5f61962bcc75e_Rectangle 26-p-1080.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82c3e7a5f61962bcc75e_Rectangle 26-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82c3e7a5f61962bcc75e_Rectangle 26-p-500.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82c3e7a5f61962bcc75e_Rectangle 26-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82c3e7a5f61962bcc75e_Rectangle 26-p-800.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82c3e7a5f61962bcc75e_Rectangle 26-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82c3e7a5f61962bcc75e_Rectangle 26.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82c3e7a5f61962bcc75e_Rectangle 26.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82dac82b6f32599afedd_Rectangle 25-p-1080.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82dac82b6f32599afedd_Rectangle 25-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82dac82b6f32599afedd_Rectangle 25-p-500.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82dac82b6f32599afedd_Rectangle 25-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82dac82b6f32599afedd_Rectangle 25-p-800.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82dac82b6f32599afedd_Rectangle 25-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65d47d56ff3549e596182dd4/65dc82dac82b6f32599afedd_Rectangle 25.jpg
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\65d47d56ff3549e596182dd4\65dc82dac82b6f32599afedd_Rectangle 25.jpg
+Content Type: image/jpeg
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=65d47d56ff3549e596182dc5
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\js\jquery-3.5.1.min.dc5e7f18c8.js
+Content Type: application/javascript
+
+Uri: https://ovo-procapture.webflow.io/
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\index.htm
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/project/a-visual-narrative
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\project\a-visual-narrative.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/project/exploring-perspectives
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\project\exploring-perspectives.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/project/illuminating-lifes-beauty
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\project\illuminating-lifes-beauty.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/project/marcomit
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\project\marcomit.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/project/ron-busti
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\project\ron-busti.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/project/the-empty-space
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\project\the-empty-space.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/template/change-log
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\template\change-log.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/template/instructions
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\template\instructions.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/template/licensing
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\template\licensing.html
+Content Type: text/html
+
+Uri: https://ovo-procapture.webflow.io/template/style-guide
+File Name: d:\Downloaded Web Sites\ovo-procapture.webflow.io\template\style-guide.html
+Content Type: text/html
+
